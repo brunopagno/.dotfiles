@@ -4,7 +4,7 @@
 
 local servers = {
   lua_ls = { bin = "lua-language-server", install = "mise use -g lua-language-server" },
-  ruby_lsp = { bin = "ruby-lsp", install = "gem install ruby-lsp" },
+  ruby_lsp = { bin = "ruby-lsp", install = "mise use -g ruby gem:ruby-lsp" },
   tsc = { bin = "tsc", install = "mise use -g npm:typescript@7" },
   oxlint = { bin = "oxlint" },
   oxfmt = { bin = "oxfmt" },
